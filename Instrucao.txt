@@ -1,0 +1,49 @@
+
+1. Preparação
+
+1. Compile seu projeto (ou clique em Run, se estiver na IDE).
+2. Na tela de menu, escolha:
+   - 1 - Cadastrar nova carta (opcional - use para acrescentar cidades).
+   - 2 - Listar cartas (confirma o baralho carregado).
+   - 3 - Iniciar jogo (inicia imediatamente com as 4 cartas-modelo).
+
+---
+
+2. Fluxo da partida (controlado pelo console)
+
+| Etapa | O que aparece na tela | O que você deve fazer |
+|-------|-----------------------|-----------------------|
+| Distribuição | "Cartas distribuídas! Jogador 1: 2 cartas / Jogador 2: 2 cartas" | Apenas note a divisão; quem venceu a rodada anterior será o próximo a escolher atributo |
+| Início da rodada | "Pressione ENTER para cada rodada..." | Pressione ENTER |
+| Exibição de cartas | Duas cartas completas (Jog1 e Jog2) são mostradas | Analise apenas a carta do Jogador 1 (a do Jogador 2 está visível para facilitar testes) |
+| Menu de atributo | "Escolha o atributo: 1-População ... 6-PIB per Capita" | Digite 1 - 6 e pressione ENTER |
+| Resultado | Valores comparados, anúncio de vitória/empate e placar atualizado | Leia o vencedor, depois pressione ENTER para a próxima rodada |
+| Fim de jogo | "Jogador X é o campeão!" | O programa encerra sozinho após o anúncio |
+
+---
+
+3. Mapeamento dos números de atributo
+
+1 = População
+2 = PIB (em bilhões de R$)
+3 = Área (km²)
+4 = Nº de pontos turísticos
+5 = Densidade populacional (hab/km²)
+6 = PIB per capita (R$)
+
+---
+
+4. Comandos rápidos
+
+ENTER - avança para a próxima etapa/rodada
+1-6 - seleciona o atributo da rodada
+Ctrl+C - encerra o programa a qualquer momento
+
+---
+
+5. Como adicionar mais cartas antes de jogar
+
+1. No menu principal escolha 1.
+2. Preencha: código - cidade - estado - população - PIB - área - pontos turísticos.
+3. O sistema calcula densidade e PIB per capita e confirma "Carta cadastrada com sucesso!".
+4. Repita para quantas cidades quiser. Depois volte ao menu e escolha 3 para jogador
